@@ -1,0 +1,6 @@
+*.ova
+*.vdi
+*.vbox-prev
+*.log
+.env
+*.txt~
